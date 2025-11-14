@@ -16,7 +16,15 @@ import TailwindExample from './TailwindExample.jsx'
 import EventHandling from './EventHandling.jsx'
 import EventHandling1 from './EventHandling1.jsx'
 import LaptopComponent from './LaptopComponent.jsx'
-
+import UseStateExample from './UseStateExample.jsx'
+import UseEffectExample from './UseEffectExample.jsx'
+import WithoutUseContext from './UseContext/WithoutUseContext.jsx'
+import ProviderComp from './UseContext/ProviderComp.jsx'
+import ThemeProvider from './UseContext/ThemeProvider.jsx'
+import ParentComp from './UseCallback/ParentComp.jsx'
+import ParentTheme from './UseCallback/ParentTheme.jsx'
+import UseMemoExample from './UseMemo/UseMemoExample.jsx'
+import UseReducerExample from './UseReducerExample.jsx'
 const firstElt = <h2>This is my new element</h2>
 
 function Laptop() {
@@ -68,27 +76,9 @@ let config = {
   ssd : 512
 }
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    {/* <App />
-    {firstElt} */}
-    {/* <DashboardComponent /> */}
-    {/* <LaptopFunction brand = "Dell" color = "Grey" year = {2025} model= {modelno} con = {config}/> */}
-    {/* <LaptopFunction brand = "HP" color = "Silver" /> */}
-    {/* <NewComponent />
-    <JSXBasics />
-    < Box />
-    <Student /> */}
-    {/* <UniversityClassComp name = "LPU"/> */}
-    {/* <StudentFunction name1 = "Aman" state="Punjab" age={20} course="ReactJS"/> */}
-      {/* <CSSInline />
-      <CSSExternal />
-      <CSSModule /> */}
-
-      {/* <TailwindExample /> */}
-      {/* <EventHandling /> */}
-      {/* <EventHandling1/> */}
-      {/* <LaptopComponent /> */}
-      <TailwindExample />
   
-  </StrictMode>,
+  
+<UseReducerExample />
+  
+  ,
 )
