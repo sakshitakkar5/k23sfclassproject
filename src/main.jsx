@@ -1,6 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-// import './index.css'
+import './index.css'
 import { App } from './App.jsx'
 import DashboardComponent from './DashboardComponent.jsx'
 import NewComponent from './NewComponent.jsx'
@@ -25,6 +25,12 @@ import ParentComp from './UseCallback/ParentComp.jsx'
 import ParentTheme from './UseCallback/ParentTheme.jsx'
 import UseMemoExample from './UseMemo/UseMemoExample.jsx'
 import UseReducerExample from './UseReducerExample.jsx'
+import UseReducerExample1 from './UseReducerExample1.jsx'
+import UseRefExample1 from './UseRef/UseRefExample1.jsx'
+import UseRefExample2 from './UseRef/UseRefExample2.jsx'
+import ToggleState from './CustomHook/ToggleState.jsx'
+import ControlledComponent from './FormHandling/ControlledComponent.jsx'
+import ControlledComponent1 from './FormHandling/ControlledComponent1.jsx'
 const firstElt = <h2>This is my new element</h2>
 
 function Laptop() {
@@ -77,8 +83,8 @@ let config = {
 }
 createRoot(document.getElementById('root')).render(
   
-  
-<UseReducerExample />
+
+<ControlledComponent1 />
   
   ,
 )
