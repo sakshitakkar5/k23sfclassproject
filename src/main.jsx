@@ -31,6 +31,8 @@ import UseRefExample2 from './UseRef/UseRefExample2.jsx'
 import ToggleState from './CustomHook/ToggleState.jsx'
 import ControlledComponent from './FormHandling/ControlledComponent.jsx'
 import ControlledComponent1 from './FormHandling/ControlledComponent1.jsx'
+import UncontrolledComponent from './FormHandling/UncontrolledComponent.jsx'
+import FormValidation from './FormHandling/FormValidation.jsx'
 const firstElt = <h2>This is my new element</h2>
 
 function Laptop() {
@@ -83,8 +85,7 @@ let config = {
 }
 createRoot(document.getElementById('root')).render(
   
-
-<ControlledComponent1 />
+<FormValidation />
   
   ,
 )

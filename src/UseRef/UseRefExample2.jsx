@@ -10,6 +10,7 @@ const UseRefExample2 = () => {
     useEffect(() => {
 
         preRef.current = val;
+        console.log(preRef.current);
         renderValue.current = renderValue.current + 1;
         
     }, [val]);
