@@ -33,6 +33,9 @@ import ControlledComponent from './FormHandling/ControlledComponent.jsx'
 import ControlledComponent1 from './FormHandling/ControlledComponent1.jsx'
 import UncontrolledComponent from './FormHandling/UncontrolledComponent.jsx'
 import FormValidation from './FormHandling/FormValidation.jsx'
+import HTTPRequestComp from './HTTPMethods/HTTPRequestComp.jsx'
+import HTTPRequestAxios from './HTTPMethods/HTTPRequestAxios.jsx'
+import ParentRouting from './Routing/ParentRouting.jsx'
 const firstElt = <h2>This is my new element</h2>
 
 function Laptop() {
@@ -85,7 +88,7 @@ let config = {
 }
 createRoot(document.getElementById('root')).render(
   
-<FormValidation />
+<ParentRouting />
   
   ,
 )
