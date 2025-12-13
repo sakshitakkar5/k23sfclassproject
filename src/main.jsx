@@ -36,6 +36,12 @@ import FormValidation from './FormHandling/FormValidation.jsx'
 import HTTPRequestComp from './HTTPMethods/HTTPRequestComp.jsx'
 import HTTPRequestAxios from './HTTPMethods/HTTPRequestAxios.jsx'
 import ParentRouting from './Routing/ParentRouting.jsx'
+// import ParentRouting2 from './RoutingExample/ParentRouting2.jsx'
+
+import { Provider } from 'react-redux';
+import {store} from './store.jsx';
+
+
 const firstElt = <h2>This is my new element</h2>
 
 function Laptop() {
@@ -88,7 +94,7 @@ let config = {
 }
 createRoot(document.getElementById('root')).render(
   
-<ParentRouting />
-  
-  ,
+<Provider store={store}>
+  <App/>
+</Provider>
 )

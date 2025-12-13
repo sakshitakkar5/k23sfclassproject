@@ -35,6 +35,7 @@
 // export default App
 
 import './App.css'
+import CounterUI from './ReduxPractical/CounterUI'
 // function App(){
 //         return(
 //           <div>
@@ -49,7 +50,7 @@ export const App = () =>{
 
   return(
     <div>
-      <h1>I have created an arrow function</h1>
+      <CounterUI />
     </div>
   )
 }
