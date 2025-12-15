@@ -21,6 +21,7 @@ const TodoUI = () => {
     }
   return (
     <div>
+        <h2>Todo List</h2>
         <form onSubmit={handleSubmit}>
             <input type='text' className='border-2 border-black 
             border-solid' value={todoValue} onChange={(e) => settodoValue(e.target.value)}/> 
