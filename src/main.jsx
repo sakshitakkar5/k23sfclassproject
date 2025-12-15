@@ -39,7 +39,8 @@ import ParentRouting from './Routing/ParentRouting.jsx'
 // import ParentRouting2 from './RoutingExample/ParentRouting2.jsx'
 
 import { Provider } from 'react-redux';
-import {store} from './store.jsx';
+// import {store} from './store.jsx';
+import {store1} from './store1.jsx'
 
 
 const firstElt = <h2>This is my new element</h2>
@@ -94,7 +95,7 @@ let config = {
 }
 createRoot(document.getElementById('root')).render(
   
-<Provider store={store}>
+<Provider store={store1}>
   <App/>
 </Provider>
 )

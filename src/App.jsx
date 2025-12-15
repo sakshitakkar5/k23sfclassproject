@@ -36,6 +36,7 @@
 
 import './App.css'
 import CounterUI from './ReduxPractical/CounterUI'
+import TodoUI from './ReduxPracticalTodo/TodoUI'
 // function App(){
 //         return(
 //           <div>
@@ -50,7 +51,7 @@ export const App = () =>{
 
   return(
     <div>
-      <CounterUI />
+      <TodoUI />
     </div>
   )
 }
